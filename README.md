@@ -30,8 +30,7 @@ Screenshots of the website interfaces are provided below.
 ## Live Website
 
 Live Website cannot work since no login details was assigned, only the Login Dashboard would be seen 
-
-(https://interns.everyhtingvaconcept.com)
+https://interns.everyhtingvaconcept.com
 
 
 
