@@ -31,7 +31,7 @@ Screenshots of the website interfaces are provided below.
 
 Live Website cannot work since no login details was assigned, only the Login Dashboard would be seen 
 
-[Visit the Everything VA Concept Intern Website] (https://interns.everyhtingvaconcept.com)
+(https://interns.everyhtingvaconcept.com)
 
 
 
